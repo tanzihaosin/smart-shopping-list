@@ -1,0 +1,37 @@
+:root {
+  --font-sans: 'Nunito Sans', sans-serif;
+  --font-mono: 'Source Code Pro', monospace;
+  --font-cursive: 'Playpen Sans', cursive;
+
+  --color-light-primary: #AE2B00;
+  --color-primary-container: #D1431A;
+  --color-light-secondary: #3E6A00;
+  --color-secondary-container: #B1F368;
+  --color-light-surface: #FFF9EA;
+  --color-container-low: #FDF4CA;
+  --color-surface-container: #F7EEC4;
+  --color-surface-variant: #FFDBD1;
+  --color-light-on-surface: #201C03;
+  --color-on-surface-variant: #5A413A;
+  --color-outline-variant: #E2BFB6;
+  --color-light-error: #BA1A1A;
+
+  --text-display-lg: 600 40px/48px var(--font-cursive);
+  --text-headline-md: 600 24px/30px var(--font-cursive);
+  --text-title-lg: 600 20px/28px var(--font-sans);
+  --text-body-lg: 400 16px/24px var(--font-sans);
+  --text-body-md: 400 14px/20px var(--font-sans);
+  --text-mono-lg: 400 22px/28px var(--font-mono);
+  --text-mono-md: 400 15px/22px var(--font-mono);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
