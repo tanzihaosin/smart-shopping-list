@@ -23,7 +23,21 @@
           <div class="shopping-list__header-total-sum">3 385 ₽</div>
         </div>
       </header>
-      <div>Main</div>
+      <form id="shopping-list-form" class="shopping-list__form">
+        <label class="shopping-list__form-label">
+          <span class="shopping-list__form-name">Название товара</span>
+          <input class="shopping-list__form-input input" name="title" type="text" placeholder="Например, Сыр пармезан" />
+        </label>
+        <label class="shopping-list__form-label">
+          <span class="shopping-list__form-name">Кол-во</span>
+          <input class="shopping-list__form-input input" name="count" type="text" placeholder="1" />
+        </label>
+        <label class="shopping-list__form-label">
+          <span class="shopping-list__form-name">Цена за шт., ₽</span>
+          <input class="shopping-list__form-input input" name="price" type="text" placeholder="250" />
+        </label>
+        <button type="submit" class="shopping-list__form-submit button button_primary">Добавить</button>
+      </form>
       <footer>Footer</footer>
     </section>
   </main>
