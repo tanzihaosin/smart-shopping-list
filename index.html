@@ -27,69 +27,26 @@
       <form id="shopping-list-form" class="shopping-list__form">
         <label class="shopping-list__form-label">
           <span class="shopping-list__form-name">Название товара</span>
-          <input class="shopping-list__form-input input" name="title" type="text" placeholder="Например, Сыр пармезан" />
+          <input id="shopping-list-form-name" class="shopping-list__form-input input" name="title" type="text" placeholder="Например, Сыр пармезан" />
         </label>
         <label class="shopping-list__form-label">
           <span class="shopping-list__form-name">Кол-во</span>
-          <input class="shopping-list__form-input input" name="count" type="text" placeholder="1" />
+          <input id="shopping-list-form-count" class="shopping-list__form-input input" name="count" type="text" placeholder="1" />
         </label>
         <label class="shopping-list__form-label">
           <span class="shopping-list__form-name">Цена за шт., ₽</span>
-          <input class="shopping-list__form-input input" name="price" type="text" placeholder="250" />
+          <input id="shopping-list-form-price" class="shopping-list__form-input input" name="price" type="text" placeholder="250" />
         </label>
         <button type="submit" class="shopping-list__form-submit button button_primary">Добавить</button>
       </form>
       <ul class="shopping-list__products">
-        <li class="shopping-list__product">
-          <label class="shopping-list__product-label">
-            <input class="shopping-list__product-checkbox" type="checkbox" />
-            <span class="shopping-list__product-checkbox-box"></span>
-            <span class="shopping-list__product-label-wrapper">
-              <span class="shopping-list__product-title">Лосось филе</span>
-              <span class="shopping-list__product-price">890 ₽ за шт.</span>
-            </span>
-          </label>
-          <div class="shopping-list__product-count">
-            <button class="shopping-list__product-count-button shopping-list__product-count-button_decrease" type="button">
-              -
-            </button>
-            <span class="shopping-list__products-count">2</span>
-            <button class="shopping-list__product-count-button shopping-list__product-count-button_increase" type="button">
-              +
-            </button>
-          </div>
-          <span class="shopping-list__products-total">1 780 ₽</span>
-        </li>
-        <li class="shopping-list__product">
-          <label class="shopping-list__product-label">
-            <input class="shopping-list__product-checkbox" type="checkbox" />
-            <span class="shopping-list__product-checkbox-box"></span>
-            <span class="shopping-list__product-label-wrapper">
-              <span class="shopping-list__product-title">Лосось филе</span>
-              <span class="shopping-list__product-price">890 ₽ за шт.</span>
-            </span>
-          </label>
-          <div class="shopping-list__product-count">
-            <button type="button" class="shopping-list__product-count-button shopping-list__product-count-button_decrease">
-              -
-            </button>
-            <span class="shopping-list__products-count">2</span>
-            <button type="button" class="shopping-list__product-count-button shopping-list__product-count-button_increase">
-              +
-            </button>
-          </div>
-          <span class="shopping-list__products-total">1 780 ₽</span>
-        </li>
-      </ul>
-      <div class="shopping-list__products-purchased">
-        <div class="shopping-list__products-purchased-label">Куплено</div>
-        <ul class="shopping-list__products">
+        <template id="shopping-list-product">
           <li class="shopping-list__product">
             <label class="shopping-list__product-label">
               <input class="shopping-list__product-checkbox" type="checkbox" />
               <span class="shopping-list__product-checkbox-box"></span>
               <span class="shopping-list__product-label-wrapper">
-              <span class="shopping-list__product-title line-through">Лосось филе</span>
+              <span class="shopping-list__product-title">Лосось филе</span>
               <span class="shopping-list__product-price">890 ₽ за шт.</span>
             </span>
             </label>
@@ -102,9 +59,34 @@
                 +
               </button>
             </div>
-            <span class="shopping-list__products-total line-through">1 780 ₽</span>
+            <span class="shopping-list__products-total">1 780 ₽</span>
           </li>
-        </ul>
+        </template>
+      </ul>
+      <div class="shopping-list__products-purchased">
+<!--        <div class="shopping-list__products-purchased-label">Куплено</div>-->
+<!--        <ul class="shopping-list__products">-->
+<!--          <li class="shopping-list__product">-->
+<!--            <label class="shopping-list__product-label">-->
+<!--              <input class="shopping-list__product-checkbox" type="checkbox" />-->
+<!--              <span class="shopping-list__product-checkbox-box"></span>-->
+<!--              <span class="shopping-list__product-label-wrapper">-->
+<!--              <span class="shopping-list__product-title line-through">Лосось филе</span>-->
+<!--              <span class="shopping-list__product-price">890 ₽ за шт.</span>-->
+<!--            </span>-->
+<!--            </label>-->
+<!--            <div class="shopping-list__product-count">-->
+<!--              <button class="shopping-list__product-count-button shopping-list__product-count-button_decrease" type="button">-->
+<!--                - -->
+<!--              </button>-->
+<!--              <span class="shopping-list__products-count">2</span>-->
+<!--              <button class="shopping-list__product-count-button shopping-list__product-count-button_increase" type="button">-->
+<!--                +-->
+<!--              </button>-->
+<!--            </div>-->
+<!--            <span class="shopping-list__products-total line-through">1 780 ₽</span>-->
+<!--          </li>-->
+<!--        </ul>-->
       </div>
       <footer class="shopping-list__footer">
         <div class="shopping-list__footer-total">
